@@ -34,7 +34,7 @@ pingpongします。
 ![vote2](https://alpharomeo323.github.io/images/404_reference/vote2.png)
 
 選択肢に対応するボタンを押して投票・投票解除を行います。  
-投票すると、即座に投票数と得票率が更新されます[^1]。  
+投票すると、即座に投票数と得票率が更新されます。(得票率は合計して100%にならない/超える可能性があります)  
 投票を終了・再開したい場合は"End/Restart"ボタンを押してください。
 
 ![vote3_voted](https://alpharomeo323.github.io/images/404_reference/vote3_voted.png)
@@ -65,7 +65,7 @@ pingpongします。
 ```
 -p
 ```
-も追加してください。[^2]
+も追加してください。(このとき、選択解除はできません)
 
 ![vote8](https://alpharomeo323.github.io/images/404_reference/vote8.png)
 
