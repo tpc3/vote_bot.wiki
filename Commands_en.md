@@ -113,7 +113,7 @@ Add
 ```
 -a
 ```
-to NOT record who voted.
+to hide who voted.
 
 ![vote5](https://alpharomeo323.github.io/images/404_reference/vote5.png)
 
