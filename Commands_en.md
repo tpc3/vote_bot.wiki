@@ -14,7 +14,7 @@ Display help.
 ```
 
 ## ping
-return "pong."
+Return "pong."
 ```
 ~ping
 ```
@@ -24,7 +24,7 @@ return "pong."
 Start vote.
 
 ### Basics
-input
+Input
 ```
 ~vote [Title of a vote] [choice1] [choice2] ... (up to 20 choices)
 ```
