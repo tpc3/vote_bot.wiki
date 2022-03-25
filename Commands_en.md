@@ -1,5 +1,3 @@
-TO-DO: Replace screenshots containing Japanese
-
 # Command Reference
 
 ## Default Prefix
@@ -38,8 +36,11 @@ Next one is an vote example of maximum choices.
 ![vote2-en](https://user-images.githubusercontent.com/88263340/160117271-0cd2e7bc-8bbf-41fc-9946-0cbfa041b9a0.png)
 
 Push a button of the desired choice to vote/unvote.
+
 voting causes immediate update of numbers of votes and percentage of votes.
+
 (The sum of percentages may not add up to 100% due to the cut off after decimal point.) 
+
 To end/restart vote, push "End/Restart" button.
 
 ![vote1-voted-en](https://user-images.githubusercontent.com/88263340/160119460-ca772d9e-ba3a-4e06-b115-ac42b69a54a8.png)
