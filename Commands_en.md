@@ -42,7 +42,7 @@ voting causes immediate update of numbers of votes and percentage of votes.
 (The sum of percentages may not add up to 100% due to the cut off after decimal point.) 
 To end/restart vote, push "End/Restart" button.
 
-![vote3_voted](https://alpharomeo323.github.io/images/404_reference/vote3_voted.png)
+![vote1-voted-en](https://user-images.githubusercontent.com/88263340/160119460-ca772d9e-ba3a-4e06-b115-ac42b69a54a8.png)
 
 ### Add Description
 
