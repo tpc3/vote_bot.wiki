@@ -88,7 +88,7 @@ to end a vote automatically when it's due.
 
 ![vote4](https://alpharomeo323.github.io/images/404_reference/vote4.png)
 
-The way RFC3339 works is explained in [here](https://medium.com/easyread/understanding-about-rfc-3339-for-datetime-formatting-in-software-engineering-940aa5d5f68a). Technical detail [here](ttps://datatracker.ietf.org/doc/html/rfc3339).
+The way RFC3339 works is explained in [here](https://medium.com/easyread/understanding-about-rfc-3339-for-datetime-formatting-in-software-engineering-940aa5d5f68a). Technical detail [here](https://datatracker.ietf.org/doc/html/rfc3339).
 
 ### Restrict unvote
 
