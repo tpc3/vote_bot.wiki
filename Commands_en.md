@@ -1,3 +1,5 @@
+**WARNING: translated from JP and it may be unprecise.**
+
 # Command Reference
 
 ## Default Prefix
