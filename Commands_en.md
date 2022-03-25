@@ -28,16 +28,18 @@ input
 ```
 ~vote [Title of a vote] [choice1] [choice2] ... (up to 20 choices)
 ```
+
 to make a vote.
 
-![vote1](https://alpharomeo323.github.io/images/404_reference/vote1.png)
+![vote1-en](https://user-images.githubusercontent.com/88263340/160117078-677685d5-349c-4bd4-b174-b2e64b33f6ad.png)
 
 Next one is an vote example of maximum choices.
 
-![vote2](https://alpharomeo323.github.io/images/404_reference/vote2.png)
+![vote2-en](https://user-images.githubusercontent.com/88263340/160117271-0cd2e7bc-8bbf-41fc-9946-0cbfa041b9a0.png)
 
 Push a button of the desired choice to vote/unvote.
-voting causes immediate update of numbers of votes and percentage of votes[^1].  
+voting causes immediate update of numbers of votes and percentage of votes.
+(The sum of percentages may not add up to 100% due to the cut off after decimal point.) 
 To end/restart vote, push "End/Restart" button.
 
 ![vote3_voted](https://alpharomeo323.github.io/images/404_reference/vote3_voted.png)
@@ -51,7 +53,7 @@ Add
 ```
 to make a description of a vote.
 
-![vote3](https://alpharomeo323.github.io/images/404_reference/vote3.png)
+![vote3-en](https://user-images.githubusercontent.com/88263340/160117900-07b9332b-4f77-4c68-ab74-ed67716f12fd.png)
 
 ### Enable Multi-selection
 
@@ -62,7 +64,7 @@ Add
 ```
 to enable Multi-selection.
 
-![vote7](https://alpharomeo323.github.io//images/404_reference/vote7.png)
+![vote4-en](https://user-images.githubusercontent.com/88263340/160117947-f5f60fb5-1f9c-4138-a07a-e890f78e7972.png)
 
 If you select more than the Max number(If not specified, it's 1), the bot warns about it in DM.
 
@@ -73,9 +75,9 @@ If you want to make a vote that it's valid to select a same option multiple time
 ```
 -p
 ```
-as well.[^2]
+as well. In this case, **you cannot unvote**.
 
-![vote8](https://alpharomeo323.github.io/images/404_reference/vote8.png)
+![vote5-en](https://user-images.githubusercontent.com/88263340/160117984-1b0bb368-279e-4c19-a77c-958531041d27.png)
 
 ### Set a due
 
@@ -123,12 +125,8 @@ Add
 ```
 to hide the progress.
 
-![vote6](https://alpharomeo323.github.io/images/404_reference/vote6.png)
+![vote6-en](https://user-images.githubusercontent.com/88263340/160118002-3c34a41c-a404-4da0-bf91-7d47fcc392c5.png)
 
 Result is shown when you end the vote.
 
-![vote6_voted](https://alpharomeo323.github.io/images/404_reference/vote6_voted.png)
-
-
-[^1]: The sum of percentages may not add up to 100% due to the cut off after decimal point.
-[^2]: In this case, you cannot unvote.
+![vote6-voted-en](https://user-images.githubusercontent.com/88263340/160118203-8c737886-8da4-4e61-8f51-0a79b734a3f1.png)
